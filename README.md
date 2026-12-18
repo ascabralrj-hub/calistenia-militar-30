@@ -1,9 +1,19 @@
-# Calistenia Militar 30 — V2 Intensidade
+# Calistenia Militar 30 — V2.2 corrigida + Futebol
 
-Sessões de aproximadamente 20 minutos: 3 min aquecimento, bloco principal e 3 min de volta à calma. Divisão semanal: peito/ombros/tríceps; pernas/glúteos; costas/core; tornozelos/panturrilhas/pés; corpo inteiro; força geral; recuperação ativa. A progressão aumenta o tempo de trabalho por exercício nas semanas seguintes.
+## Instalação no GitHub Pages (Android)
+1. Baixe e extraia este ZIP.
+2. No repositório GitHub, abra `Add file` > `Upload files`.
+3. Envie os sete arquivos que estão na raiz desta pasta (index.html, app.js, style.css, sw.js, manifest.json, icon.svg e README.md), substituindo os existentes.
+4. Confirme em `Commit changes`.
+5. Aguarde alguns minutos e abra o site. Se aparecer a versão antiga, feche a aba, limpe o cache do site ou abra em uma aba anônima.
 
-## Publicação
-Extraia o ZIP e envie os arquivos da pasta `cm30build` para a raiz do repositório GitHub. Em Settings → Pages, selecione Deploy from a branch, branch `main`, pasta `/(root)` e salve. Abra a URL publicada no Chrome do Android e escolha Instalar app/Adicionar à tela inicial.
+## O que foi atualizado
+- Corrigido o módulo de futebol e mantidos calendário, cronômetro, registros e exportação JSON.
+- Sessões de calistenia ampliadas para pelo menos 15 minutos.
+- Corrida estacionária leve e saltos baixos bilaterais incluídos em progressão.
+- Cada etapa tem link para vídeos demonstrativos no YouTube e orientação de transição.
+- Cache do PWA atualizado.
 
-## Segurança
-Trabalhe com esforço moderado a forte, mantendo 2–3 repetições possíveis antes da falha. Não treine até a falha. Não force movimentos com dor articular ou tendínea; interrompa se a dor aumentar, alterar sua marcha ou persistir após o treino. Exercícios de panturrilha/tornozelo somente sem dor e com apoio. Esta versão evita saltos e movimentos explosivos. Se houver dor recorrente, procure avaliação profissional antes de progredir.
+## Atenção
+Os links de vídeo abrem resultados de busca do YouTube para o exercício específico (não são vídeos próprios hospedados no app). A progressão não equivale a liberação médica. Se houver dor crescente, alteração da passada, inchaço ou piora na manhã seguinte, interrompa/reduza e procure avaliação profissional.
+Os dados permanecem no armazenamento local do navegador. Antes de limpar dados/cache, use Exportar meus dados (JSON).
